@@ -140,7 +140,7 @@ tox-uv = "tox_uv"
 ty = "ty"
 
 [tool.pytest.ini_options]
-addopts = "-s -v -x --strict-markers -m 'not extra and not network' --doctest-modules --cov=src"
+addopts = "-s -v -x --strict-markers -m 'not extra and not network' --doctest-modules"
 doctest_optionflags = [
   "ALLOW_BYTES",
   "ALLOW_UNICODE",
