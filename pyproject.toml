@@ -78,7 +78,6 @@ requires-python = ">=3.11"
 
 [project.optional-dependencies]
 # optional runtime dependencies only
-align = ["uta-align~=0.3"]
 
 [project.scripts]
 "hgvs-shell" = "hgvs.shell:shell"
